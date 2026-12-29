@@ -28,8 +28,8 @@ importers:
         specifier: ^26.6.12
         version: 26.6.12
       aws-cdk:
-        specifier: 2.1152.0
-        version: 2.1152.0
+        specifier: 2.1153.0
+        version: 2.1153.0
       dotenv:
         specifier: ^18.0.10
         version: 18.0.10
@@ -934,8 +934,8 @@ packages:
       - yaml
       - mime-types
 
-  aws-cdk@2.1152.0:
-    resolution: {integrity: sha512-3L3p2C0FC62rejd9jbJpPaUVxzrSMzCfDdCpNVe7JmNnxWfNfX+lwca9YIqEH7CJJaXXUnBmpvx6GHxM6QxDrQ==}
+  aws-cdk@2.1153.0:
+    resolution: {integrity: sha512-oOHVKMMDnZ6ANjq4wa4QPEXQ60SLo/djBKhNW7gWapHp8E9dGNoCLxal2IKLcwCL1uzKIpraTga/6rL4vfcstw==}
     engines: {node: '>= 22.0.0'}
     hasBin: true
 
@@ -3024,7 +3024,7 @@ snapshots:
       '@aws-cdk/cloud-assembly-schema': 56.3.0
       constructs: 10.8.0
 
-  aws-cdk@2.1152.0: {}
+  aws-cdk@2.1153.0: {}
 
   babel-jest@30.5.2(@babel/core@7.28.5):
     dependencies:
